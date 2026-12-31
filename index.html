@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>باب الفاعل: شرح سهل وتفاعلي</title>
+<meta name="description" content="الدرس ٣٤ من النحو: تعريف الفاعل، وأحكامه الثلاثة، ومتى نضع تاء التأنيث، ومتى يُحذف الفاعل، مع اختبار قصير.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="باب الفاعل: شرح سهل وتفاعلي">
+<meta property="og:description" content="الدرس ٣٤ من النحو: جرّب الأمثلة بنفسك ثم اختبر فهمك.">
+<meta property="og:url" content="https://ahmedmunaf2.github.io/nahw-34-alfael/">
+<meta property="og:image" content="https://ahmedmunaf2.github.io/nahw-34-alfael/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#D3E4B9">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23B8123F'/><path d='M40 18c-7-5-15 0-13 7 2 6 11 5 13 0 1 10-6 19-20 22' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Lalezar&family=Readex+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --paper:#F6F9F1; --pista:#D3E4B9; --card:#FFFFFF; --ink:#16271F; --muted:#4C5E54; --line:#C6D5B4;
+  --verb:#1B4FAE; --fail:#B8123F; --ta:#A85500; --deep:#12372B;
+  --ok:#17683F; --okbg:#E0F2E4; --no:#A61B2B; --nobg:#FBE6E6; --maybe:#7A4E00; --maybebg:#FFF0C9;
+  --display:"Lalezar","Readex Pro",sans-serif;
+  --body:"Readex Pro","Segoe UI",Tahoma,sans-serif;
+  --naskh:"Amiri","Traditional Arabic",serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.95 var(--body);overflow-wrap:break-word}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:3px solid var(--verb);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+.v{color:var(--verb)} .f{color:var(--fail)} .t{color:var(--ta)}
+.ex{font-family:var(--naskh);font-weight:700;font-size:1.22em;line-height:1.8}
+.aya{font-family:var(--naskh);font-size:1.35em;line-height:2}
+.ay{font-family:var(--naskh);font-size:1.25em;font-weight:400;line-height:1.7}
+.ref{font-family:var(--body);font-size:14px;color:var(--muted);white-space:nowrap}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--pista);border-bottom:1px solid #b7cd97}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding-block:8px}
+nav .wrap::-webkit-scrollbar{display:none}
+nav a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:5px 13px;border-radius:99px}
+nav a:hover{background:#c2d8a2}
+nav a[aria-current]{background:var(--deep);color:#fff}
+
+/* hero */
+.hero{background:var(--pista);padding:44px 0 60px}
+.hero .lesson{font-weight:500;color:#33483c}
+h1{font:400 clamp(64px,13vw,132px)/1.25 var(--display);color:var(--deep)}
+.hero .lead{font-size:clamp(18px,2.3vw,22px);max-width:34em;line-height:1.85}
+.stage{background:var(--card);border-radius:28px;margin-top:30px;padding:26px clamp(18px,4vw,44px) 28px}
+.stage>p:first-child{color:var(--muted)}
+.sentence{display:flex;flex-wrap:wrap;justify-content:center;gap:4px clamp(14px,3vw,34px);padding:10px 0 6px}
+.w{display:flex;flex-direction:column;align-items:center;font-family:var(--naskh);font-weight:700;font-size:clamp(50px,10vw,96px);line-height:1.65}
+.w small{font:500 15px/1.5 var(--body);color:var(--muted);border-top:3px solid currentColor;padding:4px 12px 0}
+.w.v small,.w.f small{color:inherit}
+.pop{animation:pop .38s cubic-bezier(.2,1.3,.5,1)}
+@keyframes pop{from{transform:translateY(-14px);opacity:0}}
+.say{text-align:center;max-width:38em;margin:12px auto 0;min-height:3.9em}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+.chip{border:2px solid var(--line);background:var(--card);border-radius:99px;padding:5px 18px;font-family:var(--naskh);font-weight:700;font-size:21px;line-height:1.7}
+.chip:hover{border-color:var(--fail)}
+.chip[aria-pressed=true]{background:var(--fail);border-color:var(--fail);color:#fff}
+
+/* sections */
+section{padding:72px 0}
+section.alt{background:#fff}
+h2{font:400 clamp(36px,5.6vw,56px)/1.4 var(--display);color:var(--deep)}
+h3{font:400 clamp(25px,3.2vw,31px)/1.5 var(--display);color:var(--deep)}
+.intro{max-width:40em;font-size:18px;margin-bottom:30px}
+.btn{background:var(--deep);color:#fff;border-radius:99px;padding:8px 24px;font-weight:500}
+.btn:hover{background:#1d5341}
+.btn.ghost{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+
+/* definition */
+.def{font-family:var(--naskh);font-weight:700;font-size:clamp(25px,3.8vw,38px);line-height:2.15}
+.def button{border-bottom:4px dotted var(--fail);padding:0 4px;line-height:1.7;text-align:start}
+.def button:hover{background:#fdeef1}
+.def button[aria-pressed=true]{background:var(--fail);color:#fff;border-radius:10px;border-bottom-color:transparent}
+.defbox{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:22px 26px;margin-top:20px;min-height:220px}
+.defbox p+p{margin-top:10px}
+.note{background:var(--maybebg);border-radius:22px;padding:20px 26px;margin-top:26px}
+.note strong{font-weight:600}
+
+/* game */
+.game{margin-top:52px;background:var(--pista);border-radius:28px;padding:28px clamp(18px,4vw,44px)}
+.game .big{font-family:var(--naskh);font-weight:700;font-size:clamp(31px,6vw,56px);line-height:1.9;text-align:center;margin:8px 0}
+.game mark{background:none;color:var(--fail);border-bottom:4px solid var(--fail)}
+.row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center}
+.fb{border-radius:16px;padding:12px 20px;margin:16px auto 0;max-width:40em;text-align:center}
+.fb.ok{background:var(--okbg);color:var(--ok)} .fb.no{background:var(--nobg);color:var(--no)}
+.fb b{font-weight:600}
+.count{text-align:center;color:#33483c;font-size:15px}
+
+/* rules */
+.rule{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 48px;padding:36px 0;border-top:2px solid var(--line)}
+.rule .panel{background:var(--paper);border-radius:22px;padding:22px 26px}
+.rule .w{font-size:clamp(38px,6vw,60px)}
+.rule .say{min-height:5.9em}
+.pairs{width:100%;border-collapse:collapse}
+.pairs th{font-weight:500;font-size:15px;color:var(--muted);text-align:start;padding:4px 8px}
+.pairs td{padding:8px;border-top:1px solid var(--line);font-family:var(--naskh);font-weight:700;font-size:clamp(20px,2.6vw,25px);line-height:1.8}
+.pairs td:last-child{color:var(--no);text-decoration:line-through;text-decoration-thickness:2px}
+.quote{padding:16px 0 0;margin-top:14px;border-top:2px dotted var(--line)}
+
+/* taa band */
+.band{background:var(--deep);color:#F1F7EC;--verb:#A9CBFF;--fail:#FFA3B8;--ta:#FFCB52;--muted:#B9CFC2}
+.band h2,.band h3{color:#fff}
+.band :focus-visible{outline-color:#FFCB52}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px 44px;margin-bottom:40px}
+.two .ex{font-size:34px}
+.wiz{background:#F6F9F1;color:var(--ink);border-radius:28px;padding:28px clamp(18px,4vw,44px) 32px;--verb:#1B4FAE;--fail:#B8123F;--ta:#A85500;--muted:#4C5E54}
+.wiz h3{color:var(--deep)}
+.path{display:flex;flex-wrap:wrap;gap:6px;min-height:34px;margin:6px 0 10px;font-size:14px}
+.path span{background:var(--pista);border-radius:99px;padding:3px 13px}
+.path:empty{display:none}
+.q{font-weight:600;font-size:21px;margin-bottom:12px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px}
+.opt{background:#fff;border:2px solid var(--line);border-radius:18px;padding:13px 18px;text-align:start;line-height:1.65}
+.opt:hover{border-color:var(--deep)}
+.opt span{display:block;color:var(--muted);font-family:var(--naskh);font-size:20px}
+.res{border-radius:20px;padding:20px 26px}
+.res .verdict{font:400 32px/1.5 var(--display)}
+.res .ex{font-size:30px}
+.must{background:var(--okbg)} .must .verdict{color:var(--ok)}
+.may{background:var(--maybebg)} .may .verdict{color:var(--maybe)}
+.mustnt{background:var(--nobg)} .mustnt .verdict{color:var(--no)}
+.wiz .row{justify-content:flex-start;margin-top:18px}
+
+.cases{margin-top:56px}
+#cs{margin-top:16px}
+.case{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 28px;align-items:center;padding:18px 0;border-top:1px solid #3a6152}
+.case .ex{font-size:clamp(27px,4vw,36px)}
+.case p{color:#D5E4D9}
+.case p.ex{color:#F1F7EC}
+.sw{display:inline-flex;border:2px solid #6f9685;border-radius:99px;padding:3px}
+.sw button{border-radius:99px;padding:3px 16px;font-size:15px}
+.sw button[aria-pressed=true]{background:#FFCB52;color:#16271F;font-weight:500}
+.fixed{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:36px 48px;margin-top:52px}
+.fixed li{margin-top:12px}
+.fixed ul{list-style:none;padding:0}
+
+/* deletion */
+.dels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.del{background:var(--card);border:2px solid var(--line);border-radius:24px;padding:22px 26px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.del .aya{font-size:27px}
+.del .out{min-height:66px;width:100%;border:2px dashed var(--fail);border-radius:16px;padding:8px 16px;display:flex;align-items:center;margin-top:auto}
+.del .out.open{border-style:solid;background:#fdeef1}
+.del .out button{color:var(--fail);font-weight:500;width:100%;text-align:start}
+
+/* summary */
+.sum{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:0 48px}
+.sum li{padding:16px 0;border-top:2px solid var(--line)}
+.sum b{font-weight:600;color:var(--fail)}
+details{margin-top:34px;background:var(--paper);border-radius:22px;padding:16px 26px}
+summary{cursor:pointer;font-weight:600}
+.matn{font-family:var(--naskh);font-size:24px;line-height:2.15;margin-top:10px}
+
+/* quiz */
+.quiz{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:28px clamp(18px,4vw,44px) 32px;max-width:820px}
+.bar{height:8px;border-radius:9px;background:#e3ecd6;margin:8px 0 18px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--fail);border-radius:9px;transition:width .35s}
+.quiz .q{font-size:22px;line-height:1.8}
+.ans{display:grid;gap:10px}
+.ans button{border:2px solid var(--line);border-radius:16px;padding:10px 20px;text-align:start}
+.ans button:not(:disabled):hover{border-color:var(--deep)}
+.ans button:disabled{cursor:default}
+.ans .good{background:var(--okbg);border-color:var(--ok);color:var(--ok);font-weight:500}
+.ans .bad{background:var(--nobg);border-color:var(--no);color:var(--no)}
+.quiz .fb{margin-inline:0;text-align:start;max-width:none}
+.quiz .row{justify-content:flex-start;margin-top:18px}
+.score{font:400 72px/1.3 var(--display);color:var(--fail)}
+
+footer{background:var(--pista);padding:34px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+
+@media(max-width:760px){
+  section{padding:54px 0}
+  .rule{grid-template-columns:minmax(0,1fr);padding:28px 0}
+  .case{grid-template-columns:minmax(0,1fr)}
+  .rule .panel,.defbox,.note,.del,details{padding-inline:18px}
+  .hero{padding:26px 0 44px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="أقسام الدرس"><div class="wrap">
+  <a href="#def">التعريف</a><a href="#rules">الأحكام</a><a href="#taa">التاء</a><a href="#del">الحذف</a><a href="#sum">الخلاصة</a><a href="#quiz">الاختبار</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <p class="lesson">النحو، الدرس ٣٤</p>
+  <h1>الفاعل</h1>
+  <p class="lead">اسمٌ مرفوع يأتي بعد فعله، ويدلّنا على مَن فعل الفعل أو اتّصف به. اسأل: «مَن قام؟» والجواب هو الفاعل.</p>
+  <div class="stage">
+    <p>غيّر الفاعل، وراقب ماذا يحدث للفعل:</p>
+    <div class="sentence" id="heroS"></div>
+    <div class="chips" id="heroC"></div>
+    <p class="say" id="heroT" aria-live="polite"></p>
+  </div>
+</div></header>
+
+<main>
+<section id="def"><div class="wrap">
+  <h2>ما الفاعل بالضبط؟</h2>
+  <p class="intro">هذا تعريف ابن هشام كاملًا. يبدو طويلًا، لكنه أربع قطع سهلة. اضغط على كل قطعة لتفهمها.</p>
+  <p class="def" id="defS"></p>
+  <div class="defbox" id="defT" aria-live="polite"></div>
+  <p class="note"><strong>انتبه:</strong> ليس شرطًا أن يكون الفاعل قد «فعل» شيئًا. في <span class="ex"><span class="v">ماتَ</span> <span class="f">عمرٌو</span></span> لم يصنع عمرو الموت، ومع ذلك هو فاعل؛ لأن الفعل أُسنِد إليه.</p>
+
+  <div class="game">
+    <h3>فاعل أم ليس فاعلًا؟</h3>
+    <p>احكم على الكلمة التي تحتها خط.</p>
+    <p class="big" id="gS"></p>
+    <div class="row" id="gB"></div>
+    <div id="gF" aria-live="polite"></div>
+    <p class="count" id="gC" style="margin-top:14px"></p>
+  </div>
+</div></section>
+
+<section id="rules" class="alt"><div class="wrap">
+  <h2>للفاعل ثلاثة أحكام</h2>
+  <p class="intro">وهو قبل ذلك كله مرفوع دائمًا. احفظ هذه الثلاثة وقد حفظت أكثر الباب.</p>
+
+  <div class="rule">
+    <div><h3>١. لا يتقدّم على فعله</h3>
+      <p>الفعل أولًا ثم الفاعل. إذا قدّمت الاسم لم يعد فاعلًا، بل صار <b>مبتدأ</b>.</p></div>
+    <div class="panel">
+      <div class="sentence" id="swS"></div>
+      <p class="say" id="swT" aria-live="polite"></p>
+      <div class="row"><button class="btn" id="swB"></button></div>
+    </div>
+  </div>
+
+  <div class="rule">
+    <div><h3>٢. فعله يبقى مفردًا</h3>
+      <p>سواء كان الفاعل واحدًا أو اثنين أو جماعة، لا نضيف إلى الفعل علامة تثنية ولا جمع.</p></div>
+    <div class="panel">
+      <table class="pairs"><thead><tr><th>قُل</th><th>لا تقُل</th></tr></thead><tbody>
+        <tr><td><span class="v">قامَ</span> <span class="f">أخوكَ</span></td><td style="text-decoration:none;color:var(--muted);font:400 15px var(--body)">هذا هو الأصل</td></tr>
+        <tr><td><span class="v">قامَ</span> <span class="f">أخواكَ</span></td><td>قاما أخواكَ</td></tr>
+        <tr><td><span class="v">قامَ</span> <span class="f">إخوتُكَ</span></td><td>قاموا إخوتُكَ</td></tr>
+        <tr><td><span class="v">قامَ</span> <span class="f">نِسوتُكَ</span></td><td>قُمنَ نِسوتُكَ</td></tr>
+      </tbody></table>
+      <div class="quote">
+        <p><b>لغة قليلة</b> عند بعض العرب تُلحق العلامة، وعليها جاء في الحديث:</p>
+        <p class="ex">«يتعاقبونَ فيكم ملائكةٌ بالليل وملائكةٌ بالنهار»</p>
+        <p>والأكثر: يتعاقبُ فيكم ملائكةٌ.</p>
+        <p class="ex">«أَوَمُخْرِجِيَّ هُمْ؟»</p>
+        <p>أصلها «أَوَمُخْرِجُوِيَ هم»، فقُلبت الواو ياءً وأُدغمت في الياء. والأكثر: أَوَمُخْرِجِي هم، بتخفيف الياء.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="rule">
+    <div><h3>٣. فعله يؤنَّث إذا كان مؤنثًا</h3>
+      <p>نقول <span class="ex"><span class="v">قام</span> <span class="f">زيدٌ</span></span> و<span class="ex"><span class="v">قامَ<span class="t">تْ</span></span> <span class="f">هندٌ</span></span>.</p></div>
+    <div class="panel"><p>هذه التاء تكون أحيانًا واجبة، وأحيانًا جائزة، وأحيانًا ممتنعة. لذلك لها قسم خاص بها.</p>
+      <p style="margin-top:12px"><a class="btn" style="text-decoration:none;display:inline-block" href="#taa">إلى قسم التاء</a></p></div>
+  </div>
+</div></section>
+
+<section id="taa" class="band"><div class="wrap">
+  <h2>متى نضع التاء؟</h2>
+  <p class="intro">أولًا، شكل التاء يختلف حسب الكلمة التي تلحقها:</p>
+  <div class="two">
+    <div><p class="ex"><span class="v">قامَ<span class="t">تْ</span></span> <span class="f">هندٌ</span></p><p>تاء <b>ساكنة</b> مع الفعل الماضي.</p></div>
+    <div><p class="ex">زيدٌ <span class="v">قائمَ<span class="t">ةٌ</span></span> <span class="f">أمُّهُ</span></p><p>تاء <b>متحركة</b> مع الوصف.</p></div>
+  </div>
+
+  <div class="wiz">
+    <h3>اسأل المساعد: أضع التاء أم لا؟</h3>
+    <div class="path" id="wP"></div>
+    <div id="wB" aria-live="polite"></div>
+  </div>
+
+  <div class="cases">
+    <h3>التاء جائزة في أربع مسائل</h3>
+    <p>كلا الوجهين صحيح. بدّل بينهما وانظر:</p>
+    <div id="cs"></div>
+  </div>
+
+  <div class="fixed">
+    <div><h3>التاء واجبة</h3><ul>
+      <li><b>المؤنث الحقيقي المتصل بفعله</b>، وليس بعد نِعم وبئس:<br><span class="aya">﴿إِذْ <span class="v">قَالَ<span class="t">تِ</span></span> <span class="f">امْرَأَتُ</span> عِمْرَانَ﴾</span> <span class="ref">آل عمران ٣٥</span></li>
+      <li><b>الضمير المتصل العائد على مؤنث</b>:<br><span class="ex">الشمسُ <span class="v">طلعَ<span class="t">تْ</span></span></span></li>
+      <li><b>جمع المؤنث السالم</b>، لأنه يأخذ حكم مفرده:<br><span class="ex"><span class="v">جاءَ<span class="t">تِ</span></span> <span class="f">الهنداتُ</span></span></li>
+    </ul></div>
+    <div><h3>التاء ممتنعة</h3><ul>
+      <li><b>جمع المذكر السالم</b>، لأنه يأخذ حكم مفرده:<br><span class="ex"><span class="v">قامَ</span> <span class="f">الزيدونَ</span></span></li>
+      <li><b>المؤنث بعد «إلا»</b> في النثر:<br><span class="ex">ما <span class="v">قامَ</span> إلا هندٌ</span><br>لأن الفاعل الحقيقي مذكر محذوف، والتقدير: ما قام <span class="f">أحدٌ</span> إلا هند. و«هند» بدلٌ منه.</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section id="del"><div class="wrap">
+  <h2>أين اختفى الفاعل؟</h2>
+  <p class="intro">الأصل أن الفاعل لا يُحذف، إلا في أربعة مواضع. خمّن المحذوف ثم اكشفه.</p>
+  <div class="dels" id="ds"></div>
+  <p class="note"><strong>زيادة من الحاشية:</strong> يُحذف الفاعل أيضًا مع نون التوكيد الثقيلة، كواو الجماعة في «لا تضرِبُنَّ يا زيدون» وياء المخاطبة في «لا تضرِبِنَّ يا هند»؛ تخلصًا من التقاء الساكنين.</p>
+</div></section>
+
+<section id="sum" class="alt"><div class="wrap">
+  <h2>الخلاصة في دقيقة</h2>
+  <ul class="sum" style="margin-top:18px">
+    <li><b>الفاعل:</b> اسم مرفوع، قبله فعل أو ما يشبهه، وقع منه الفعل أو قام به.</li>
+    <li><b>الترتيب:</b> الفعل ثم الفاعل. إذا تقدّم الاسم صار مبتدأ.</li>
+    <li><b>العدد:</b> الفعل يبقى مفردًا: قام رجل، قام رجلان، قام رجال.</li>
+    <li><b>التاء واجبة:</b> مؤنث حقيقي متصل بفعله، أو ضمير متصل يعود على مؤنث.</li>
+    <li><b>التاء جائزة:</b> مجازي التأنيث، والحقيقي المفصول بغير «إلا»، وبعد نِعم وبئس، ومع جمع التكسير.</li>
+    <li><b>الجمع السالم:</b> كمفرده. قام الزيدون بلا تاء، وقامت الهندات بالتاء.</li>
+    <li><b>بعد «إلا»:</b> لا تاء في النثر: ما قام إلا هند.</li>
+    <li><b>يُحذف الفاعل</b> في: الاستثناء المفرَّغ، وفاعل المصدر، ونائب الفاعل، و«أفعِلْ» في التعجب.</li>
+  </ul>
+  <details><summary>نص المتن للحفظ</summary>
+    <p class="matn">بابٌ: الفاعلُ مرفوعٌ، كـ«قام زيدٌ» و«مات عمرٌو»، ولا يتأخّرُ عاملُه عنه، ولا تلحقُه علامةُ تثنيةٍ ولا جمعٍ، بل يُقال: قام رجلان ورجالٌ ونساءٌ، كما يُقال: قام رجلٌ، وشذّ «يتعاقبون فيكم ملائكةٌ بالليل»، «أوَمُخرجيَّ هم». وتلحقُه علامةُ تأنيثٍ إن كان مؤنثًا، كـ«قامت هندٌ» و«طلعت الشمسُ»، ويجوز الوجهان في مجازيّ التأنيثِ الظاهرِ، نحو: ﴿قَدْ جَاءَتْكُم مَّوْعِظَةٌ مِّن رَّبِّكُمْ﴾، ﴿قَدْ جَاءَتْكُم بَيِّنَةٌ﴾، وفي الحقيقيّ المنفصلِ، نحو «حضرتِ القاضيَ امرأةٌ»، والمتصلِ في باب «نِعمَ وبِئسَ» نحو «نِعمتِ المرأةُ هندٌ»، وفي الجمع، نحو: ﴿قَالَتِ الْأَعْرَابُ﴾، إلا جمعَي التصحيحِ فكمفردَيهما، نحو: «قام الزيدون» و«قامت الهنداتُ». وإنما امتنع في النثر نحو: «ما قامتْ إلا هندٌ»؛ لأن الفاعلَ مذكرٌ محذوفٌ، كحذفه في نحو: ﴿أَوْ إِطْعَامٌ فِي يَوْمٍ ذِي مَسْغَبَةٍ ۝ يَتِيمًا﴾، و﴿قُضِيَ الْأَمْرُ﴾، و﴿أَسْمِعْ بِهِمْ وَأَبْصِرْ﴾، ويمتنع في غيرهنّ.</p>
+  </details>
+</div></section>
+
+<section id="quiz"><div class="wrap">
+  <h2>اختبر نفسك</h2>
+  <p class="intro">عشرة أسئلة، ومع كل إجابة شرح قصير.</p>
+  <div class="quiz" id="qz"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>مُلخَّص من باب الفاعل في «شرح قطر الندى» لابن هشام، الصفحات ١٨٢ إلى ١٨٥.</p>
+  <button class="btn" id="share">شارك الدرس</button>
+</div></footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const ar=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const V=s=>`<span class="v">${s}</span>`,F=s=>`<span class="f">${s}</span>`,T=s=>`<span class="t">${s}</span>`;
+const Q=s=>s.replace(/﴿.*?﴾/g,'<span class="ay">$&</span>');
+const word=(txt,role,c='',pop)=>`<span class="w ${c} ${pop?'pop':''}"><span>${txt}</span><small>${role}</small></span>`;
+
+/* ١) الجملة الافتتاحية */
+const hero=[
+ ['رجلٌ',0,'الضمة','مفرد مذكر، وهذا هو الأصل. الفاعل مرفوع بالضمة.'],
+ ['رجلانِ',0,'الألف','صارا اثنين، والفعل بقي «قامَ». لا نقول: قاما رجلان. والرفع هنا بالألف لأنه مثنى.'],
+ ['رجالٌ',0,'الضمة','صاروا جماعة، والفعل ما زال «قامَ». لا نقول: قاموا رجال.'],
+ ['الزيدونَ',0,'الواو','جمع مذكر سالم، والفعل لم يتغير. والرفع هنا بالواو.'],
+ ['هندٌ',1,'الضمة','الفاعل مؤنث، فدخلت التاء الساكنة على الفعل: قامَتْ.'],
+ ['الهنداتُ',1,'الضمة','جمع مؤنث سالم: التاء موجودة لأنه مؤنث، ولا نقول: قُمنَ الهندات.']
+];
+let hi=0;
+function drawHero(i,first){
+  const taChanged=!first&&hero[i][1]!==hero[hi][1];hi=i;const h=hero[i];
+  const verb=h[1]?`قامَ${T(h[0].startsWith('ال')?'تِ':'تْ')}`:'قامَ';
+  $('heroS').innerHTML=word(verb,'فعل','v',taChanged)+word(h[0],'فاعل مرفوع ب'+h[2],'f',!first);
+  $('heroT').textContent=h[3];
+  [...$('heroC').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
+}
+$('heroC').innerHTML=hero.map(h=>`<button class="chip">${h[0]}</button>`).join('');
+[...$('heroC').children].forEach((b,i)=>b.onclick=()=>drawHero(i));
+drawHero(0,true);
+
+/* ٢) التعريف */
+const defs=[
+ ['اسمٌ صريحٌ أو مؤوَّلٌ به','،',`<p><b>المعنى:</b> الفاعل اسم. إما اسم واضح مثل ${F('زيد')}، أو ضمير، أو كلام نستطيع تحويله إلى اسم.</p><p class="aya">﴿أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا ${F('أَن تَخْشَعَ')} قُلُوبُهُمْ﴾ <span class="ref">الحديد ١٦</span></p><p>«أن تخشع» ليست اسمًا في اللفظ، لكن معناها: ${F('الخشوع')}. فهي فاعل «يأنِ».</p><p>والحروف التي تصنع هذا التحويل هنا ثلاثة: أنَّ، وأنْ، وما. مثل: يعجبني أنك مجتهد، أي: اجتهادُك.</p>`],
+ ['أُسنِد إليه فعلٌ أو مؤوَّلٌ به','،',`<p><b>المعنى:</b> قبل الفاعل فعل، أو كلمة تعمل عمل الفعل.</p><p class="aya">﴿${V('مُّخْتَلِفٌ')} ${F('أَلْوَانُهُ')}﴾ <span class="ref">النحل ٦٩</span></p><p>«مختلف» اسم وليست فعلًا، لكنها بمعنى «يختلف». لذلك صارت «ألوانُه» فاعلًا لها.</p>`],
+ ['مقدَّمٌ عليه بالأصالة','،',`<p><b>المعنى:</b> الفعل يأتي قبل الفاعل، وهذا مكانه الأصلي.</p><p>خرج بهذا مثالان:</p><p><span class="ex">زيدٌ قامَ</span>: زيد مبتدأ، لأن الفعل جاء بعده.</p><p><span class="ex">قائمٌ زيدٌ</span>: زيد مبتدأ مؤخر، لأن «قائم» خبر، ومكانه الأصلي بعد المبتدأ.</p>`],
+ ['واقعًا منه أو قائمًا به','',`<p><b>المعنى:</b> الفاعل إما صنع الفعل، وإما اتصف به.</p><p><span class="ex">${V('ضربَ')} ${F('زيدٌ')} عمرًا</span>: الضرب <b>وقع من</b> زيد.</p><p><span class="ex">${V('علِمَ')} ${F('زيدٌ')}</span>: العلم <b>قائم بـ</b>زيد، أي صفة فيه.</p><p>وخرج بهذا <span class="ex">ضُرِبَ زيدٌ</span>: الضرب وقع <b>على</b> زيد، فهو نائب فاعل.</p>`]
+];
+$('defS').innerHTML='الفاعل: '+defs.map(d=>`<button>${d[0]}</button>${d[1]}`).join(' ');
+const dbs=[...$('defS').querySelectorAll('button')];
+const drawDef=i=>{$('defT').innerHTML=defs[i][2];dbs.forEach((b,k)=>b.setAttribute('aria-pressed',k===i))};
+dbs.forEach((b,i)=>b.onclick=()=>drawDef(i));drawDef(0);
+
+/* ٣) لعبة الحكم */
+const game=[
+ ['قامَ <mark>زيدٌ</mark>',1,'اسم مرفوع، والفعل قبله، والقيام وقع منه.'],
+ ['<mark>زيدٌ</mark> قامَ',0,'تقدّم الاسم على الفعل، فهو مبتدأ. والفاعل ضمير مستتر تقديره «هو».'],
+ ['ماتَ <mark>عمرٌو</mark>',1,'لم يصنع الموت، لكن الفعل أُسند إليه وقام به.'],
+ ['ضُرِبَ <mark>زيدٌ</mark>',0,'الضرب وقع عليه لا منه، فهو نائب فاعل.'],
+ ['شرابٌ مختلفٌ <mark>ألوانُه</mark>',1,'«مختلف» بمعنى يختلف، فرفعت «ألوانه» فاعلًا.'],
+ ['قائمٌ <mark>زيدٌ</mark>',0,'«قائم» خبر مقدَّم، وزيد مبتدأ مؤخر.'],
+ ['يعجبني <mark>أنكَ مجتهدٌ</mark>',1,'مصدر مؤول، والتقدير: يعجبني اجتهادُك.']
+];
+let gi=0,gs=0;
+function drawGame(){
+  if(gi===game.length){
+    $('gS').textContent=`${ar(gs)} من ${ar(game.length)}`;
+    $('gF').innerHTML=`<p class="fb ok">${gs===game.length?'ممتاز! صرت تميّز الفاعل بسهولة.':'أحسنت. أعد المحاولة لتثبّت المعلومة.'}</p>`;
+    $('gB').innerHTML='<button class="btn">العب مرة أخرى</button>';$('gC').textContent='';
+    $('gB').firstChild.onclick=()=>{gi=gs=0;drawGame()};return;
+  }
+  $('gS').innerHTML=game[gi][0];$('gF').innerHTML='';$('gC').textContent=`${ar(gi+1)} من ${ar(game.length)}`;
+  $('gB').innerHTML='<button class="btn">فاعل</button><button class="btn ghost">ليس فاعلًا</button>';
+  [...$('gB').children].forEach((b,k)=>b.onclick=()=>{
+    const ok=(k===0)===!!game[gi][1];if(ok)gs++;
+    $('gF').innerHTML=`<p class="fb ${ok?'ok':'no'}"><b>${ok?'صحيح.':game[gi][1]?'بل هو فاعل.':'ليس فاعلًا.'}</b> ${game[gi][2]}</p>`;
+    $('gB').innerHTML=`<button class="btn">${gi+1<game.length?'الجملة التالية':'النتيجة'}</button>`;
+    $('gB').firstChild.onclick=()=>{gi++;drawGame()};$('gB').firstChild.focus({preventScroll:true});
+  });
+}
+drawGame();
+
+/* ٤) التقديم والتأخير */
+let sw=false;
+function drawSw(){
+  $('swS').innerHTML=sw?word('أخواكَ','مبتدأ')+word(`قام${F('ا')}`,'فعل، والألف فاعل','v'):word('قامَ','فعل','v')+word('أخواكَ','فاعل','f');
+  $('swT').innerHTML=sw?'صار «أخواك» مبتدأ، والفاعل الآن هو الألف في «قاما»، والجملة خبر. ولا يجوز أن تقول: أخواك قام.':'الترتيب الصحيح: الفعل ثم الفاعل.';
+  $('swB').textContent=sw?'أعِد الترتيب':'قدِّم «أخواك» على الفعل';
+}
+$('swB').onclick=()=>{sw=!sw;drawSw()};drawSw();
+
+/* ٥) مساعد التاء */
+const tree={
+ start:{q:'ما نوع الفاعل؟',o:[['مؤنث ظاهر','هند، المرأة، الشمس','nima'],['جمع','الزيدون، الهندات، الأعراب','jam'],['ضمير متصل يعود على مؤنث','الشمسُ طلعت','dam'],['مذكر','زيد، أخواك','masc']]},
+ nima:{q:'هل الفعل «نِعم» أو «بئس»؟',o:[['نعم','نِعم المرأةُ هند','rnima'],['لا','فعل آخر','illa']]},
+ illa:{q:'هل جاء المؤنث بعد «إلا»؟',o:[['نعم','ما قام إلا هند','rilla'],['لا','قامت هند','type']]},
+ type:{q:'مؤنث حقيقي أم مجازي؟',o:[['حقيقي','أنثى من الناس أو الحيوان: هند','sep'],['مجازي','شيء عاملته العرب معاملة المؤنث: الشمس','rmaj']]},
+ sep:{q:'هل يوجد فاصل بين الفعل والفاعل؟',o:[['لا، متصل به','قامت هند','rhaq'],['نعم، يوجد فاصل','حضرت القاضيَ امرأة','rsep']]},
+ jam:{q:'أي جمع هو؟',o:[['مذكر سالم','الزيدون','rjm'],['مؤنث سالم','الهندات','rjf'],['تكسير','الزيود، الهنود، الأعراب','rjt']]},
+ masc:{r:'mustnt',v:'لا تاء',e:`${V('قامَ')} ${F('زيدٌ')}`,w:'الفاعل مذكر، فلا حاجة إلى علامة تأنيث.'},
+ dam:{r:'must',v:'التاء واجبة',e:`الشمسُ ${V('طلعَ'+T('تْ'))}`,w:'الفاعل ضمير يعود على مؤنث. ولا فرق هنا بين الحقيقي والمجازي.'},
+ rnima:{r:'may',v:'التاء جائزة',e:`${V('نِعمَ'+T('تِ'))} ${F('المرأةُ')} هندٌ`,w:'ويجوز: نِعمَ المرأةُ هندٌ.'},
+ rilla:{r:'mustnt',v:'التاء ممتنعة في النثر',e:`ما ${V('قامَ')} إلا هندٌ`,w:'لأن الفاعل في الحقيقة مذكر محذوف: ما قام أحدٌ إلا هند.'},
+ rmaj:{r:'may',v:'التاء جائزة، وهي أرجح',e:`${V('طلعَ'+T('تِ'))} ${F('الشمسُ')}`,w:'ويجوز: طلعَ الشمسُ.'},
+ rhaq:{r:'must',v:'التاء واجبة',e:`${V('قامَ'+T('تْ'))} ${F('هندٌ')}`,w:'مؤنث حقيقي متصل بفعله، فلا يجوز: قام هند.'},
+ rsep:{r:'may',v:'التاء جائزة، وهي أفصح',e:`${V('حضرَ'+T('تِ'))} القاضيَ ${F('امرأةٌ')}`,w:'الفاصل «القاضيَ» سمح بالوجهين، فيجوز: حضرَ القاضيَ امرأةٌ.'},
+ rjm:{r:'mustnt',v:'التاء ممتنعة',e:`${V('قامَ')} ${F('الزيدونَ')}`,w:'جمع المذكر السالم مثل مفرده: قام زيد.'},
+ rjf:{r:'must',v:'التاء واجبة',e:`${V('جاءَ'+T('تِ'))} ${F('الهنداتُ')}`,w:'جمع المؤنث السالم مثل مفرده: جاءت هند.'},
+ rjt:{r:'may',v:'التاء جائزة',e:`${V('جاءَ'+T('تِ'))} ${F('الزيودُ')}`,w:'التأنيث على معنى «الجماعة»، والتذكير على معنى «الجمع».'}
+};
+let trail=[];
+function drawWiz(node='start',focus){
+  const n=tree[node];
+  $('wP').innerHTML=trail.map(t=>`<span>${t[1]}</span>`).join('');
+  $('wB').innerHTML=n.q?`<p class="q">${n.q}</p><div class="opts">${n.o.map(o=>`<button class="opt">${o[0]}<span>${o[1]}</span></button>`).join('')}</div>`
+    :`<div class="res ${n.r}"><p class="verdict">${n.v}</p><p class="ex">${n.e}</p><p>${n.w}</p></div>`;
+  if(n.q)[...$('wB').querySelectorAll('.opt')].forEach((b,i)=>b.onclick=()=>{trail.push([node,n.o[i][0]]);drawWiz(n.o[i][2],1)});
+  if(trail.length){
+    const r=document.createElement('div');r.className='row';
+    r.innerHTML='<button class="btn ghost">خطوة للخلف</button><button class="btn">ابدأ من جديد</button>';
+    r.children[0].onclick=()=>drawWiz(trail.pop()[0],1);
+    r.children[1].onclick=()=>{trail=[];drawWiz('start',1)};
+    $('wB').append(r);
+  }
+  if(focus)$('wB').querySelector('button').focus({preventScroll:true});
+}
+drawWiz();
+
+/* ٦) المسائل الجائزة */
+const cases=[
+ ['مجازي التأنيث الظاهر',['طلعَ','تِ'],F('الشمسُ'),'التاء أرجح. وجاء الوجهان في القرآن: ﴿قَدْ جَاءَتْكُم بَيِّنَةٌ﴾ في الأعراف ٧٣، و﴿فَقَدْ جَاءَكُم بَيِّنَةٌ﴾ في الأنعام ١٥٧.'],
+ ['حقيقي التأنيث، وبينه وبين فعله فاصل غير «إلا»',['حضرَ','تِ'],'القاضيَ '+F('امرأةٌ'),'التاء أفصح.'],
+ ['بعد «نِعم» و«بئس»',['نِعمَ','تِ'],F('المرأةُ')+' هندٌ','وكذلك: بئس المرأةُ، وبئست المرأةُ.'],
+ ['جمع التكسير',['جاءَ','تِ'],F('الزيودُ'),'بالتاء على معنى الجماعة، وبدونها على معنى الجمع. ومنه ﴿قَالَتِ الْأَعْرَابُ﴾ في الحجرات ١٤.']
+];
+$('cs').innerHTML=cases.map((c,i)=>`<div class="case"><div><p><b>${ar(i+1)}. ${c[0]}</b></p><p class="ex"></p><p>${Q(c[3])}</p></div><div class="sw" role="group" aria-label="${c[0].replace(/"/g,'')}"><button>بالتاء</button><button>بدون التاء</button></div></div>`).join('');
+[...$('cs').children].forEach((el,i)=>{
+  const c=cases[i],b=el.querySelectorAll('.sw button'),p=el.querySelector('p.ex');
+  const set=k=>{p.innerHTML=V(c[1][0]+(k?'':T(c[1][1])))+' '+c[2];b.forEach((x,j)=>x.setAttribute('aria-pressed',j===k))};
+  b.forEach((x,j)=>x.onclick=()=>set(j));set(0);
+});
+
+/* ٧) الحذف */
+const dels=[
+ ['الاستثناء المفرَّغ','<span class="ex" style="font-size:27px">ما قامَ إلا هندٌ</span>',`ما قامَ ${F('أحدٌ')} إلا هندٌ`],
+ ['فاعل المصدر','<span class="aya">﴿أَوْ إِطْعَامٌ فِي يَوْمٍ ذِي مَسْغَبَةٍ ۝ يَتِيمًا ذَا مَقْرَبَةٍ﴾</span> <span class="ref">البلد ١٤ و١٥</span>',`أو إطعامُ${F('ـهُ')} يتيمًا`],
+ ['باب نائب الفاعل','<span class="aya">﴿وَقُضِيَ الْأَمْرُ﴾</span> <span class="ref">هود ٤٤</span>',`وقضى ${F('اللهُ')} الأمرَ`],
+ ['«أفعِلْ» في التعجب، إذا دلّ عليه مثله قبله','<span class="aya">﴿أَسْمِعْ بِهِمْ وَأَبْصِرْ﴾</span> <span class="ref">مريم ٣٨</span>',`أسمِعْ بهم وأبصِرْ ${F('بهم')}`]
+];
+$('ds').innerHTML=dels.map((d,i)=>`<div class="del"><h3>${ar(i+1)}. ${d[0]}</h3><p>${d[1]}</p><div class="out" aria-live="polite"><button>اكشف الفاعل المحذوف</button></div></div>`).join('');
+$('ds').querySelectorAll('.out').forEach((o,i)=>o.firstChild.onclick=()=>{o.classList.add('open');o.innerHTML=`<p>التقدير: <span class="ex">${dels[i][2]}</span></p>`});
+
+/* ٨) الاختبار */
+const quiz=[
+ ['أي جملة هي الصحيحة عند أكثر العرب؟',['قاما الرجلانِ','قامَ الرجلانِ','قاموا الرجلانِ'],1,'الفعل يبقى مفردًا مهما كان عدد الفاعل.'],
+ ['ما إعراب «زيد» في: «زيدٌ قامَ»؟',['فاعل مقدَّم','نائب فاعل','مبتدأ'],2,'الفاعل لا يتقدم على فعله، فإذا تقدم الاسم صار مبتدأ.'],
+ ['لماذا «عمرو» فاعل في «ماتَ عمرٌو» مع أنه لم يصنع الموت؟',['لأن الفعل أُسنِد إليه وقام به','لأنه اسم عَلَم','لأنه جاء في آخر الجملة'],0,'الفاعل مَن وقع منه الفعل أو قام به.'],
+ ['ما فاعل «يأنِ» في ﴿أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا أَن تَخْشَعَ قُلُوبُهُمْ﴾؟',['الذين','المصدر المؤول «أن تخشع»','قلوبهم'],1,'التقدير: الخشوع. أما «قلوبهم» ففاعل «تخشع».'],
+ ['في أي جملة تجب التاء؟',['طلعتِ الشمسُ','حضرتِ القاضيَ امرأةٌ','قامتْ هندٌ'],2,'هند مؤنث حقيقي متصل بفعله. والجملتان الأخريان يجوز فيهما الوجهان.'],
+ ['ما حكم: «الشمسُ طلعَ»؟',['خطأ، والتاء واجبة','جائز','جائز، والتاء أرجح'],0,'الفاعل ضمير يعود على مؤنث، فتجب التاء: الشمسُ طلعتْ.'],
+ ['ما حكم: «طلعَ الشمسُ»؟',['خطأ','جائز، والتاء أرجح','واجب'],1,'الشمس اسم ظاهر مجازي التأنيث، فيجوز الوجهان.'],
+ ['أكمل في النثر: «ما ... إلا هندٌ»',['قامتْ','قُمنَ','قامَ'],2,'الفاعل مذكر محذوف: ما قام أحدٌ إلا هند.'],
+ ['أي جمع لا يجوز معه الوجهان؟',['الزيدون','الأعراب','الهنود'],0,'جمع المذكر السالم كمفرده، فلا تلحق فعله التاء.'],
+ ['ما أصل ﴿وَقُضِيَ الْأَمْرُ﴾ قبل حذف الفاعل؟',['قضى الأمرُ نفسَه','قضى اللهُ الأمرَ','قُضي اللهُ الأمرَ'],1,'حُذف الفاعل، وناب عنه المفعول به «الأمر» فصار مرفوعًا.']
+];
+let qi=0,qs=0;
+function drawQuiz(){
+  const z=$('qz');
+  if(qi===quiz.length){
+    const m=qs===10?'علامة كاملة! أتقنت الباب.':qs>=7?'ممتاز. راجع ما أخطأت فيه وستُتقن الباب.':qs>=5?'جيد. راجع قسم التاء ثم أعد الاختبار.':'لا بأس. اقرأ الخلاصة مرة أخرى ثم حاول من جديد.';
+    z.innerHTML=`<p class="score">${ar(qs)} من ${ar(10)}</p><p>${m}</p><div class="row"><button class="btn">أعد الاختبار</button></div>`;
+    z.querySelector('button').onclick=()=>{qi=qs=0;drawQuiz()};return;
+  }
+  const q=quiz[qi];
+  z.innerHTML=`<p>السؤال ${ar(qi+1)} من ${ar(quiz.length)}</p><div class="bar"><i style="width:${(qi+1)*10}%"></i></div><p class="q">${Q(q[0])}</p><div class="ans">${q[1].map(a=>`<button>${a}</button>`).join('')}</div><div class="after" aria-live="polite"></div>`;
+  const bs=[...z.querySelectorAll('.ans button')];
+  bs.forEach((b,i)=>b.onclick=()=>{
+    const ok=i===q[2];if(ok)qs++;
+    bs.forEach(x=>x.disabled=true);bs[q[2]].classList.add('good');if(!ok)b.classList.add('bad');
+    const a=z.querySelector('.after');
+    a.innerHTML=`<p class="fb ${ok?'ok':'no'}"><b>${ok?'صحيح.':'ليست هذه.'}</b> ${q[3]}</p><div class="row"><button class="btn">${qi+1<quiz.length?'السؤال التالي':'اعرض النتيجة'}</button></div>`;
+    a.querySelector('button').onclick=()=>{qi++;drawQuiz()};a.querySelector('button').focus({preventScroll:true});
+  });
+}
+drawQuiz();
+
+/* المشاركة والتنقل */
+$('share').onclick=async e=>{
+  const b=e.currentTarget,url=location.href.split('#')[0];
+  if(navigator.share){try{await navigator.share({title:document.title,url})}catch{}return}
+  try{await navigator.clipboard.writeText(url);b.textContent='نُسخ الرابط'}catch{b.textContent='انسخ الرابط من شريط العنوان'}
+  setTimeout(()=>b.textContent='شارك الدرس',2500);
+};
+const links=[...document.querySelectorAll('nav a')];
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)links.forEach(a=>{
+  if(a.hash==='#'+x.target.id){a.setAttribute('aria-current','true');const p=a.parentNode;p.scrollTo({left:a.offsetLeft-p.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}else a.removeAttribute('aria-current')})}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('main>section').forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
